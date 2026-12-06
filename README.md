@@ -83,6 +83,9 @@ urlpatterns = [
 
 ```
 ## OUTPUT
+
+
+![alt text](<Screenshot 2026-12-06 153255.png>)
 ![alt text](<Screenshot 2026-12-06 153129.png>)
 ![alt text](<Screenshot 2026-12-06 153159.png>)
 ![alt text](<Screenshot 2026-12-06 153207.png>)
